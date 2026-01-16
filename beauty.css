@@ -1,0 +1,44 @@
+body {
+    background-color: antiquewhite;
+}
+
+h2 {
+    color: green;
+    background-color: #ffff00);
+}
+
+.banner {
+    background-color: aqua;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;border-radius: 10px;
+}
+
+.banner img{
+    height: 100px;
+    border-radius: 100px;
+    border: 3px solid rgb(249, 151, 151);
+}
+
+.color-div div{
+    height: 50px;
+    width: 100px;
+}
+
+
+
+#red{
+    margin-top: 100px;
+    background-color: rgb(255, 0, 0);
+    
+}
+
+#green{
+    background-color: rgb(0, 255, 0);
+}
+
+#blue{
+    background-color: rgb(0, 0, 255);
+}

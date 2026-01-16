@@ -1,0 +1,41 @@
+h1{
+    text-align: center;
+    color: rgba(98, 0, 255, 0.757);
+    text-decoration: blue underline wavy;
+    text-s
+}   
+
+/* *{
+    background-color: antiquewhite;
+    color: red;
+} */
+
+.banner-div{
+    height: 200px;
+    background-color: aliceblue;
+}
+
+
+#unique-dibba{
+    border: 50px solid rgba(255, 0, 0, 0.25);
+}
+
+
+#h4id{
+    color: blue;
+}
+
+.h4class{
+    color: red;
+}
+
+.sqdiv{
+    height: 500px;
+    width: 500px;
+}
+
+/* monospaces are amazing!!!!! */
+#para {
+    font-family: monospace;
+    font-size: 1px;
+}
